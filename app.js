@@ -267,13 +267,4 @@
 //f.
 //Qs6 (Bonus). Write a program to check if 2 numbers have the same last digit.
 // Eg : 32 and 47852 have the same last digit i.e. 2
-// let a=prompt("Enter n");
-// let b=prompt("Enter n");
-// let alastdig=a%10;
-// let blastdig=b%10;
-// if(alastdig==blastdig){
-//     console.log("same");
-// }
-// else{
-//     console.log("not same");
-// }
+
